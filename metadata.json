@@ -1,0 +1,6 @@
+{
+  "name": "Community Forum & Real-Time Chat",
+  "description": "A high-performance full-stack community platform combining threaded forum discussions (posts, votes, replies, categories) with direct and channel-based real-time chat (channels, direct messaging, typing awareness, status indicator, moderation, search, and system notifications). Built for students, developers, and portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
